@@ -1,0 +1,9 @@
+HƯỚNG DẪN SỬ DỤNG CÔNG CỤ GIAO DIỆN CỬA SỔ CHO XIAOMI MI TV 4X
+
+1. Giải nén toàn bộ thư mục này.
+2. Nếu dùng tính năng tự tải APK từ GitHub (Nút số 1), bạn mở file `Xiaomi_4X_Tool.ps1` bằng Notepad và thay đường link GitHub của bạn ở 3 dòng đầu file:
+   - $ATV_LAUNCHER_URL
+   - $MORELOCALE_URL
+   - $KEYBOARD_URL
+3. Nhấp đúp chuột vào file `Chay_Cong_Cu_TV.bat` để mở giao diện cửa sổ Windows.
+4. Nhập địa chỉ IP của TV vào ô trống trên màn hình -> Bấm "Kết Nối ADB" -> Chọn các nút chức năng tương ứng.
